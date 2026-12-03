@@ -1,0 +1,38 @@
+# Backend API Dependencies
+# Python 3.9+
+
+# Install CUDA-enabled wheels so WhisperX can use an exposed NVIDIA GPU.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.8.0+cu128
+torchaudio==2.8.0+cu128
+torchvision==0.23.0+cu128
+torchcodec>=0.7.0,<0.8.0
+whisperx==3.8.5
+pyannote-audio==4.0.4
+
+# Flask API
+Flask==3.0.0
+flask-cors==4.0.0
+urllib3>=2.6.3              # URI string decoding
+uuid                        # UUID generation
+pathvalidate                # Filename and folder name sanitization
+
+# AI Grading
+ollama==0.4.4               # Ollama Python client for LLM-based grading
+
+# Core Scientific Computing
+numpy>=2.0.2,<2.3.0
+
+# AI Transcription
+nltk>=3.9.0
+
+# Speaker Separation
+librosa~=0.11.0
+
+# Data Processing
+pandas>=2.1.0,<3.0.0              # For loading questions from EMSQA.csv
+
+# Nature Code Detection
+sentence-transformers>=5.1.0,<6.0.0  # For text embeddings in nature code detection
+scikit-learn>=1.5.0,<2.0.0        # For cosine similarity calculations
